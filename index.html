@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Jeopardy</title>
+<meta name="claude:search" content="A Christmas Jeopardy party game for teams. Each round deals a fresh board of holiday trivia at random from a question bank, with clue cards, scoring, Daily Doubles, and Final Jeopardy wagers. Deep green and red game board with gold dollar values, like a TV quiz show.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+
+<header class="top">
+  <h1>Christmas Jeopardy</h1>
+  <span id="roundLabel" class="round"></span>
+  <nav class="actions" id="actions" hidden>
+    <button class="btn gold" id="finalBtn">Final Jeopardy</button>
+    <button class="btn ghost" id="newRoundBtn">New round</button>
+    <button class="btn ghost" id="menuBtn">Menu</button>
+  </nav>
+</header>
+
+<main>
+  <section id="setup" class="setup" hidden>
+    <h2>Set up the game</h2>
+    <p class="lede">Each round deals a new board at random from the question bank. Clues you've already played stay out until the bank runs dry.</p>
+    <div class="field">
+      <span class="label">Teams</span>
+      <div id="teamFields" class="teams-edit"></div>
+      <button class="btn ghost small" id="addTeam">Add a team</button>
+    </div>
+    <div class="row2">
+      <label class="field"><span class="label">Categories per board</span>
+        <select id="catCount"><option>4</option><option selected>5</option><option>6</option></select>
+      </label>
+      <label class="field"><span class="label">Daily Doubles per round</span>
+        <select id="ddCount"><option>0</option><option selected>1</option><option>2</option></select>
+      </label>
+    </div>
+    <p class="bankline" id="bankLine"></p>
+    <button class="btn red big" id="startBtn">Deal the first board</button>
+  </section>
+
+  <section id="game" hidden>
+    <div id="board" class="board" role="grid" aria-label="Game board"></div>
+    <div id="scores" class="scores"></div>
+  </section>
+</main>
+
+<div id="overlay" class="overlay" hidden>
+  <div id="card" class="card" role="dialog" aria-modal="true" tabindex="-1"></div>
+</div>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

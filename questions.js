@@ -56,7 +56,13 @@ window.QUESTION_BANK = {
         { value: 500, clue: "Luther Vandross named his 1995 holiday album this, one word longer than Donny Hathaway's classic.", answer: "What is \"This Is Christmas\"?" },
         { value: 600, clue: "Diana Ross sang lead on this Motown group's 1965 holiday album, \"Merry Christmas.\"", answer: "Who are the Supremes?" },
         { value: 600, clue: "Marvin Gaye recorded this song in 1972 from the point of view of a prisoner of war in Vietnam.", answer: "What is \"I Want to Come Home for Christmas\"?" },
-        { value: 600, clue: "This 1984 Band Aid charity single kept Wham!'s \"Last Christmas\" from reaching No. 1 in the UK.", answer: "What is \"Do They Know It's Christmas?\"" }
+        { value: 600, clue: "This 1984 Band Aid charity single kept Wham!'s \"Last Christmas\" from reaching No. 1 in the UK.", answer: "What is \"Do They Know It's Christmas?\"" },
+        { value: 100, clue: "Mariah Carey's \"All I Want for Christmas Is You\" comes from her 1994 album with this simple title.", answer: "What is \"Merry Christmas\"?" },
+        { value: 200, clue: "Ella Fitzgerald released this swinging holiday album in 1960.", answer: "What is \"Ella Wishes You a Swinging Christmas\"?" },
+        { value: 300, clue: "Eartha Kitt's flirty 1953 hit asks Santa for a sable, a convertible, and more.", answer: "What is \"Santa Baby\"?" },
+        { value: 400, clue: "The Jackson 5's 1970 Christmas album was produced by this Motown songwriting team, also behind \"ABC.\"", answer: "Who are The Corporation?" },
+        { value: 500, clue: "The Drifters' 1954 doo-wop version of this Irving Berlin song is a holiday favorite.", answer: "What is \"White Christmas\"?" },
+        { value: 600, clue: "Eartha Kitt first recorded \"Santa Baby\" in this year.", answer: "What is 1953?" }
       ]
     },
 
@@ -173,7 +179,10 @@ window.QUESTION_BANK = {
         { value: 500, clue: "Counting every day of the carol, the true love sends this many turtle doves in total.", answer: "What is 22?" },
         { value: 500, clue: "On the twelfth day alone, the carol lists this many gifts (1 + 2 + ... + 12).", answer: "What is 78?" },
         { value: 600, clue: "Counting repeats across all twelve days, the carol's true love sends this many gifts in total.", answer: "What is 364?" },
-        { value: 600, clue: "Partridges, doves, hens, calling birds, geese, and swans: the twelfth day alone brings this many birds.", answer: "What is 23?" }
+        { value: 600, clue: "Partridges, doves, hens, calling birds, geese, and swans: the twelfth day alone brings this many birds.", answer: "What is 23?" },
+        { value: 400, clue: "Run-D.M.C.'s \"Christmas in Hollis\" came out in this year.", answer: "What is 1987?" },
+        { value: 500, clue: "Stevie Wonder was this old when his album \"Someday at Christmas\" came out in 1967.", answer: "What is 17?" },
+        { value: 600, clue: "Counting repeats across all twelve days, the true love sends this many leaping lords.", answer: "What is 30?" }
       ]
     },
 
@@ -221,7 +230,13 @@ window.QUESTION_BANK = {
         { value: 500, clue: "In \"Last Holiday,\" Georgia Byrd travels to a luxury spa hotel in this European country.", answer: "What is the Czech Republic?" },
         { value: 600, clue: "The 2013 movie \"Black Nativity\" is based on a 1961 Christmas play by this Harlem Renaissance poet.", answer: "Who is Langston Hughes?" },
         { value: 600, clue: "In the 2013 film \"Black Nativity,\" Jennifer Hudson plays a mother and this Oscar winner plays the preacher grandfather.", answer: "Who is Forest Whitaker?" },
-        { value: 600, clue: "In \"The Best Man Holiday,\" football star Lance Sullivan plays for this NFL team.", answer: "Who are the New York Giants?" }
+        { value: 600, clue: "In \"The Best Man Holiday,\" football star Lance Sullivan plays for this NFL team.", answer: "Who are the New York Giants?" },
+        { value: 100, clue: "Morris Chestnut plays a songwriter working as a mall Santa in this 2007 romantic comedy.", answer: "What is \"The Perfect Holiday\"?" },
+        { value: 200, clue: "Romany Malco plays a widowed radio DJ in this 2019 Netflix holiday movie.", answer: "What is \"Holiday Rush\"?" },
+        { value: 300, clue: "Octavia Spencer co-stars with Will Ferrell and Ryan Reynolds in this 2022 musical spin on \"A Christmas Carol.\"", answer: "What is \"Spirited\"?" },
+        { value: 400, clue: "Vanessa Williams plays pop star Ebony Scrooge in this 2000 VH1 movie.", answer: "What is \"A Diva's Christmas Carol\"?" },
+        { value: 500, clue: "In \"The Best Man Holiday,\" the guys perform a routine to this New Edition song.", answer: "What is \"Can You Stand the Rain\"?" },
+        { value: 600, clue: "Ving Rhames plays a drag performer who takes in a mother and daughter in this 2000 film.", answer: "What is \"Holiday Heart\"?" }
       ]
     },
 
@@ -245,7 +260,13 @@ window.QUESTION_BANK = {
         { value: 500, clue: "Whitney Houston released this holiday album in 2003.", answer: "What is \"One Wish: The Holiday Album\"?" },
         { value: 600, clue: "Booker T. & the M.G.'s released this instrumental holiday album on Stax in 1966.", answer: "What is \"In the Christmas Spirit\"?" },
         { value: 600, clue: "This original song from the Jackson 5's 1970 Christmas album asks people to give love instead of presents.", answer: "What is \"Give Love on Christmas Day\"?" },
-        { value: 600, clue: "Darlene Love sang \"Christmas (Baby Please Come Home)\" on this late-night host's show nearly every year from 1986 to 2014.", answer: "Who is David Letterman?" }
+        { value: 600, clue: "Darlene Love sang \"Christmas (Baby Please Come Home)\" on this late-night host's show nearly every year from 1986 to 2014.", answer: "Who is David Letterman?" },
+        { value: 100, clue: "Chance the Rapper and Jeremih released this holiday mixtape in 2016.", answer: "What is \"Merry Christmas Lil' Mama\"?" },
+        { value: 200, clue: "This Queens hip-hop group recorded \"Christmas in Hollis\" in 1987.", answer: "Who are Run-D.M.C.?" },
+        { value: 300, clue: "Aretha Franklin's 2008 holiday album added her name to a Donny Hathaway title.", answer: "What is \"This Christmas, Aretha\"?" },
+        { value: 400, clue: "Smokey Robinson & the Miracles punned on their name with this 1970 holiday album.", answer: "What is \"The Season for Miracles\"?" },
+        { value: 500, clue: "The Temptations' 1980 holiday album, home of their \"Silent Night,\" borrows its title from a Jackson 5 song.", answer: "What is \"Give Love at Christmas\"?" },
+        { value: 600, clue: "Run-D.M.C.'s \"Christmas in Hollis\" samples this 1968 Clarence Carter song.", answer: "What is \"Back Door Santa\"?" }
       ]
     },
 
@@ -269,7 +290,13 @@ window.QUESTION_BANK = {
         { value: 500, clue: "\"The Simpsons\" aired its first full episode in December 1989, a Christmas story with this title.", answer: "What is \"Simpsons Roasting on an Open Fire\"?" },
         { value: 600, clue: "In that first \"Simpsons\" Christmas episode, the family adopts this greyhound.", answer: "Who is Santa's Little Helper?" },
         { value: 600, clue: "Before \"Everybody Hates Chris,\" Tichina Arnold played Pam on this '90s sitcom.", answer: "What is \"Martin\"?" },
-        { value: 600, clue: "\"Everybody Hates Chris\" is set in this Brooklyn neighborhood, often shortened to Bed-Stuy.", answer: "What is Bedford-Stuyvesant?" }
+        { value: 600, clue: "\"Everybody Hates Chris\" is set in this Brooklyn neighborhood, often shortened to Bed-Stuy.", answer: "What is Bedford-Stuyvesant?" },
+        { value: 100, clue: "Steve Urkel celebrates Christmas with the Winslows on this sitcom.", answer: "What is \"Family Matters\"?" },
+        { value: 200, clue: "On \"Everybody Hates Chris,\" Terry Crews plays this thrifty dad who knows the price of everything.", answer: "Who is Julius?" },
+        { value: 300, clue: "This actor plays Uncle Phil on \"The Fresh Prince of Bel-Air.\"", answer: "Who is James Avery?" },
+        { value: 400, clue: "On \"black-ish,\" Dre's dad, Pops, is played by this actor.", answer: "Who is Laurence Fishburne?" },
+        { value: 500, clue: "On \"The Fresh Prince,\" this proper British butler grumbles his way through every Banks family Christmas.", answer: "Who is Geoffrey?" },
+        { value: 600, clue: "Esther Rolle's Florida Evans hosts holiday dinners in a Chicago housing project on this '70s sitcom.", answer: "What is \"Good Times\"?" }
       ]
     },
 
@@ -293,7 +320,13 @@ window.QUESTION_BANK = {
         { value: 500, clue: "Kurt Russell plays Santa in this 2018 Netflix movie and its sequel.", answer: "What is \"The Christmas Chronicles\"?" },
         { value: 600, clue: "In \"Love Actually,\" Mark silently confesses his love at Juliet's door using these.", answer: "What are cue cards?" },
         { value: 600, clue: "The 2019 movie \"Last Christmas\" is built around the songs of this late singer.", answer: "Who is George Michael?" },
-        { value: 600, clue: "Netflix's \"A Christmas Prince\" is set in this made-up European kingdom.", answer: "What is Aldovia?" }
+        { value: 600, clue: "Netflix's \"A Christmas Prince\" is set in this made-up European kingdom.", answer: "What is Aldovia?" },
+        { value: 100, clue: "Tyler Perry plays this no-nonsense grandma, who got her own Christmas movie in 2013.", answer: "Who is Madea?" },
+        { value: 200, clue: "These matching outfits are a staple of family Christmas morning photos.", answer: "What are matching pajamas?" },
+        { value: 300, clue: "Mariah Carey and this hip-hop band played \"All I Want for Christmas Is You\" on classroom instruments on \"The Tonight Show\" in 2014.", answer: "Who are The Roots?" },
+        { value: 400, clue: "Every year, NBC airs this tree-lighting special live from New York.", answer: "What is \"Christmas in Rockefeller Center\"?" },
+        { value: 500, clue: "In \"Love Actually,\" aging rocker Billy Mack scores a holiday hit with this reworked song.", answer: "What is \"Christmas Is All Around\"?" },
+        { value: 600, clue: "In \"Love Actually,\" Joanna sings this Mariah Carey song at the school Christmas concert.", answer: "What is \"All I Want for Christmas Is You\"?" }
       ]
     },
 
@@ -317,7 +350,37 @@ window.QUESTION_BANK = {
         { value: 500, clue: "Taylor Swift released this six-song holiday EP in 2007.", answer: "What is \"The Taylor Swift Holiday Collection\"?" },
         { value: 600, clue: "Michael Bublé's album \"Christmas\" first came out in this year.", answer: "What is 2011?" },
         { value: 600, clue: "Mariah Carey's 2020 remake of \"Oh Santa!\" features Ariana Grande and this singer.", answer: "Who is Jennifer Hudson?" },
-        { value: 600, clue: "This Sia song went viral on TikTok in 2020 as fans tried to sing it in one breath.", answer: "What is \"Snowman\"?" }
+        { value: 600, clue: "This Sia song went viral on TikTok in 2020 as fans tried to sing it in one breath.", answer: "What is \"Snowman\"?" },
+        { value: 100, clue: "Busta Rhymes raps on Justin Bieber's 2011 take on this carol about a boy with a drum.", answer: "What is \"The Little Drummer Boy\"?" },
+        { value: 200, clue: "CeeLo Green released this holiday album in 2012.", answer: "What is \"CeeLo's Magic Moment\"?" },
+        { value: 300, clue: "Leona Lewis's 2013 holiday hit counts down the nights until Christmas.", answer: "What is \"One More Sleep\"?" },
+        { value: 400, clue: "This singer released \"A Tori Kelly Christmas\" in 2020.", answer: "Who is Tori Kelly?" },
+        { value: 500, clue: "Sabrina Carpenter released this holiday EP in 2023.", answer: "What is \"Fruitcake\"?" },
+        { value: 600, clue: "Mariah Carey's \"All I Want for Christmas Is You\" reached No. 1 in the UK for the first time in this year.", answer: "What is 2020?" }
+      ]
+    },
+
+    {
+      name: "Who Played Them?",
+      clues: [
+        { value: 100, clue: "This rapper and actor plays Craig in \"Friday After Next.\"", answer: "Who is Ice Cube?" },
+        { value: 100, clue: "Denzel Washington plays this angel in \"The Preacher's Wife.\"", answer: "Who is Dudley?" },
+        { value: 100, clue: "This star plays Georgia Byrd in \"Last Holiday.\"", answer: "Who is Queen Latifah?" },
+        { value: 200, clue: "In \"This Christmas,\" this British actor plays Quentin, the oldest Whitfield son.", answer: "Who is Idris Elba?" },
+        { value: 200, clue: "In \"Friday After Next,\" Mike Epps plays this character, Craig's cousin.", answer: "Who is Day-Day?" },
+        { value: 200, clue: "In \"Almost Christmas,\" this comedian and Oscar winner plays Aunt May.", answer: "Who is Mo'Nique?" },
+        { value: 300, clue: "In \"The Best Man Holiday,\" this actor plays Harper, a struggling author.", answer: "Who is Taye Diggs?" },
+        { value: 300, clue: "In \"Last Holiday,\" this rapper and actor plays Sean, Georgia's crush.", answer: "Who is LL Cool J?" },
+        { value: 300, clue: "In \"Spirited,\" this Oscar winner plays Kimberly, who works with the Ghost of Christmas Present.", answer: "Who is Octavia Spencer?" },
+        { value: 400, clue: "In \"Jingle Jangle,\" Keegan-Michael Key plays this apprentice who steals Jangle's inventions.", answer: "Who is Gustafson?" },
+        { value: 400, clue: "In \"Holiday Rush,\" Romany Malco's character Rush works as this.", answer: "What is a radio DJ?" },
+        { value: 400, clue: "In \"The Best Man Holiday,\" Terrence Howard plays this wisecracking friend.", answer: "Who is Quentin?" },
+        { value: 500, clue: "In \"This Christmas,\" Loretta Devine plays this family matriarch.", answer: "Who is Ma'Dere?" },
+        { value: 500, clue: "In \"Jingle Jangle,\" this \"Cosby Show\" star tells the story to her grandchildren.", answer: "Who is Phylicia Rashad?" },
+        { value: 500, clue: "In \"The Perfect Holiday,\" Queen Latifah and Terrence Howard play two spirits who narrate; Terrence's spirit has this name.", answer: "Who is Bah Humbug?" },
+        { value: 600, clue: "In \"Black Nativity,\" Jacob Latimore plays a teen sent from Baltimore to spend Christmas with family in this New York neighborhood.", answer: "What is Harlem?" },
+        { value: 600, clue: "In \"Trading Places,\" Eddie Murphy plays this street hustler turned commodities trader.", answer: "Who is Billy Ray Valentine?" },
+        { value: 600, clue: "In \"Die Hard,\" this actor plays Argyle, the limo driver.", answer: "Who is De'voreaux White?" }
       ]
     }
   ],
@@ -332,6 +395,7 @@ window.QUESTION_BANK = {
     { category: "Holiday Hits", clue: "Mel Tormé co-wrote \"The Christmas Song,\" made famous by Nat King Cole, with this partner.", answer: "Who is Robert Wells?" },
     { category: "Soul Music", clue: "Donny Hathaway's \"This Christmas\" first came out in 1970 on this Atlantic Records label.", answer: "What is Atco Records?" },
     { category: "Christmas TV", clue: "Boris Karloff narrated the 1966 \"Grinch\" special, but this man sang \"You're a Mean One, Mr. Grinch.\"", answer: "Who is Thurl Ravenscroft?" },
+    { category: "Soul Music", clue: "Darlene Love's \"Christmas (Baby Please Come Home)\" first came out on a Phil Spector holiday album released the same day as this tragic November 1963 event.", answer: "What is the assassination of President Kennedy?" },
     { category: "Christmas in Space", clue: "In 1965, the Gemini 6 astronauts played \"Jingle Bells\" on these two small instruments they snuck aboard.", answer: "What are a harmonica and bells?" }
   ]
 };

@@ -20,9 +20,9 @@ The game saves itself in the browser, so a refresh won't lose your scores. The a
 
 ## The question bank
 
-All questions live in [`questions.js`](questions.js). Right now it has 231 clues in 13 categories, with up to three clues at each value from $100 to $600, plus 10 Final Jeopardy clues.
+All questions live in [`questions.js`](questions.js). Right now it has 288 clues in 14 categories, with three or four clues at each value from $100 to $600, plus 11 Final Jeopardy clues.
 
-Categories: Christmas Movies, Black Christmas Movies, R&B & Pop Christmas, Soul & Hip-Hop Holidays, Modern Holiday Hits, Finish the Title, Christmas TV Classics, Holiday TV Moments, Pop Culture Christmas, Santa & Crew, Deck the Halls, Christmas History, and Christmas by the Numbers.
+Categories: Christmas Movies, Black Christmas Movies, R&B & Pop Christmas, Soul & Hip-Hop Holidays, Modern Holiday Hits, Finish the Title, Christmas TV Classics, Holiday TV Moments, Who Played Them?, Pop Culture Christmas, Santa & Crew, Deck the Halls, Christmas History, and Christmas by the Numbers.
 
 To add a clue, add a line to a category:
 

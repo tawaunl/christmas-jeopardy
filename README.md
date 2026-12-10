@@ -10,6 +10,7 @@ A Christmas Jeopardy party game that runs in any web browser. Each round deals a
 ## How a game works
 
 1. Enter team names (2 to 6 teams) and pick how many categories (4 to 6) and Daily Doubles (0 to 2) you want.
+   Check the categories you want, or leave them all unchecked for a random mix. Picked categories always make the board, open spots fill at random, and if you pick more than fit, rounds rotate through your picks. You can change the picks between rounds from **Menu**.
 2. Click **Deal the first board.** The app picks categories and one clue per dollar value from the bank.
 3. Click a dollar amount to open the clue. Mark teams right (✓) or wrong (✗); points add or subtract automatically. Press **Space** to show the answer and **Esc** to go back.
 4. Played tiles go dark and show who got them.

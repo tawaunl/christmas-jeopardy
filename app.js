@@ -35,18 +35,27 @@
   // ---------- round building ----------
   function buildRound() {
     let restarted = false;
-    if (TOTAL - new Set(S.used).size < VALUES.length * S.settings.cats / 2) { S.used = []; restarted = true; }
+    const picks = pickedNames();
+    const pickedCats = BANK.categories.filter((c) => picks.includes(c.name));
+    // The clues this round can draw from: just the picks when they fill a board, otherwise everything.
+    const poolCats = pickedCats.length >= S.settings.cats ? pickedCats : BANK.categories;
+    const poolIds = new Set(poolCats.flatMap((c) => c.clues.map((q) => q.id)));
+    const poolFresh = [...poolIds].filter((id) => !S.used.includes(id)).length;
+    if (poolFresh < VALUES.length * S.settings.cats / 2) { S.used = S.used.filter((id) => !poolIds.has(id)); restarted = true; }
     const used = new Set(S.used);
-    const scored = BANK.categories.map((cat) => {
+    const rank = (list) => list.map((cat) => {
       const freshValues = VALUES.filter((v) => cat.clues.some((c) => c.value === v && !used.has(c.id))).length;
       const freshCount = cat.clues.filter((c) => !used.has(c.id)).length;
       const wasLast = S.lastCats.includes(cat.name) ? 1 : 0;
       return { cat, score: freshValues * 100 + freshCount - wasLast * 1000 + Math.random() * 50 };
     }).sort((a, b) => b.score - a.score);
+    const fromPicks = rank(pickedCats).slice(0, S.settings.cats);
+    const fill = rank(BANK.categories.filter((c) => !picks.includes(c.name))).slice(0, S.settings.cats - fromPicks.length);
+    const scored = shuffle([...fromPicks, ...fill]);
 
     let repeats = 0;
     const onBoard = new Set(); // keep the same answer from showing up twice on one board
-    const cols = scored.slice(0, S.settings.cats).map(({ cat }) => ({
+    const cols = scored.map(({ cat }) => ({
       name: cat.name,
       tiles: VALUES.map((v) => {
         const pool = cat.clues.filter((c) => c.value === v);
@@ -72,12 +81,36 @@
     S.round = { cols, final: { id: fj.id, category: fj.category, clue: fj.clue, answer: fj.answer } };
     S.open = null; S.final = null;
     save();
-    if (restarted) toast("You've played almost every clue in the bank, so it's starting over. Add questions to questions.js for more variety.");
+    if (restarted) toast(pickedCats.length >= S.settings.cats
+      ? "You've played almost every clue in your picked categories, so they're starting over. Pick more categories for more variety."
+      : "You've played almost every clue in the bank, so it's starting over. Add questions to questions.js for more variety.");
     else if (repeats) toast(`The bank ran low, so ${repeats} clue${repeats > 1 ? "s are" : " is a"} repeat${repeats > 1 ? "s" : ""}. Reset the bank in the menu or add questions.`);
   }
 
   function markUsed(id) { if (!S.used.includes(id)) S.used.push(id); }
   const freshLeft = () => TOTAL - new Set(S.used).size;
+
+  // ---------- category picker ----------
+  const pickedNames = () => (S.settings.pick || []).filter((n) => BANK.categories.some((c) => c.name === n));
+  function pickHint() {
+    const n = pickedNames().length, b = S.settings.cats;
+    if (!n) return `Random mix: each round deals ${b} categories from all ${BANK.categories.length}.`;
+    if (n < b) return `Your ${n} pick${n > 1 ? "s" : ""} always make the board. The other ${b - n} spot${b - n > 1 ? "s are" : " is"} random.`;
+    if (n === b) return `Every board uses exactly these ${n} categories.`;
+    return `Each round deals ${b} of your ${n} picks, rotating so you see them all.`;
+  }
+  function pickerHTML() {
+    const picks = new Set(pickedNames());
+    return `<div class="picker">${BANK.categories.map((c, i) => `
+        <label class="chip ${picks.has(c.name) ? "on" : ""}"><input type="checkbox" data-pick="${i}" ${picks.has(c.name) ? "checked" : ""}><span>${esc(c.name)}</span></label>`).join("")}
+      </div>
+      <div class="row" style="justify-content:flex-start;margin-top:10px">
+        <button class="btn ghost small" data-act="pickAll">Pick all</button>
+        <button class="btn ghost small" data-act="pickNone">Clear (random mix)</button>
+      </div>
+      <p class="hint pick-hint">${esc(pickHint())}</p>`;
+  }
+  const refreshPickHint = () => document.querySelectorAll(".pick-hint").forEach((h) => { h.textContent = pickHint(); });
 
   // ---------- rendering ----------
   function render() {
@@ -86,7 +119,7 @@
     $("#game").hidden = !playing;
     $("#actions").hidden = !playing;
     $("#roundLabel").textContent = playing ? `Round ${S.roundNo}` : "";
-    if (!playing) renderSetup(); else { renderBoard(); renderScores(); }
+    if (!playing) renderSetup(); else { $("#pickerSetup").innerHTML = ""; renderBoard(); renderScores(); }
     renderOverlay();
   }
 
@@ -99,6 +132,7 @@
     $("#addTeam").disabled = S.teams.length >= 6;
     $("#catCount").value = String(S.settings.cats);
     $("#ddCount").value = String(S.settings.dd);
+    $("#pickerSetup").innerHTML = pickerHTML();
     $("#bankLine").textContent = `Question bank: ${TOTAL} clues in ${BANK.categories.length} categories, ${freshLeft()} not played yet.`;
   }
 
@@ -234,11 +268,13 @@
         <div class="menu-list">
           <p>${freshLeft()} of ${TOTAL} clues and ${finalsLeft} of ${BANK.finals.length} Final Jeopardy clues haven't been played yet.</p>
           <div class="row2">
-            <label class="field"><span class="label">Categories next round</span>
+            <label class="field"><span class="label">Categories per board</span>
               <select id="mCats">${[4, 5, 6].map((n) => `<option ${S.settings.cats === n ? "selected" : ""}>${n}</option>`).join("")}</select></label>
             <label class="field"><span class="label">Daily Doubles next round</span>
               <select id="mDd">${[0, 1, 2].map((n) => `<option ${S.settings.dd === n ? "selected" : ""}>${n}</option>`).join("")}</select></label>
           </div>
+          <div class="field" style="margin:0"><span class="label">Categories next round</span>${pickerHTML()}</div>
+          <button class="btn red" data-act="askDealNow">Deal a new board now</button>
           <button class="btn ghost" data-act="askResetBank">Reset question history</button>
           <button class="btn ghost" data-act="askNewGame">New game (change teams)</button>
           <button class="btn gold" data-act="closeDialog">Done</button>
@@ -351,6 +387,9 @@
       nextReset: () => startNextRound(true),
       newGame: () => { const keep = { used: S.used, usedFinals: S.usedFinals, teams: S.teams.map((t) => ({ name: t.name, score: 0 })), settings: S.settings };
         S = Object.assign(fresh(), keep); save(); dialog = null; render(); },
+      pickAll: () => { S.settings.pick = BANK.categories.map((c) => c.name); save(); render(); },
+      pickNone: () => { S.settings.pick = []; save(); render(); },
+      askDealNow: () => confirm("Deal a new board now?", "Unplayed clues on this board go back into the bank. Scores stay as they are.", "Deal new board", () => startNextRound(false)),
       askNewGame: () => confirm("Start a new game?", "This ends the current game. Your question history is kept, so you won't see repeats.", "New game", acts.newGame),
       askResetBank: () => confirm("Reset question history?", "Every clue in the bank becomes available again, including ones you've played.", "Reset history", () => { S.used = []; S.usedFinals = []; save(); toast("Question history reset."); }),
       confirmYes: () => { const run = dialog.run; dialog = null; run(); render(); },
@@ -362,9 +401,17 @@
   document.addEventListener("change", (e) => {
     const el = e.target;
     if (el.dataset.team !== undefined) { S.teams[+el.dataset.team].name = el.value; save(); }
-    if (el.id === "mCats") { S.settings.cats = +el.value; save(); }
+    if (el.dataset.pick !== undefined) {
+      const name = BANK.categories[+el.dataset.pick].name;
+      const set = new Set(pickedNames());
+      if (el.checked) set.add(name); else set.delete(name);
+      S.settings.pick = BANK.categories.map((c) => c.name).filter((n) => set.has(n));
+      el.closest(".chip").classList.toggle("on", el.checked);
+      save(); refreshPickHint();
+    }
+    if (el.id === "mCats") { S.settings.cats = +el.value; save(); refreshPickHint(); }
     if (el.id === "mDd") { S.settings.dd = +el.value; save(); }
-    if (el.id === "catCount") { S.settings.cats = +el.value; save(); }
+    if (el.id === "catCount") { S.settings.cats = +el.value; save(); refreshPickHint(); }
     if (el.id === "ddCount") { S.settings.dd = +el.value; save(); }
     if (el.dataset.wager !== undefined && S.final) { S.final.wagers[+el.dataset.wager] = el.value === "" ? undefined : +el.value; save(); }
   });

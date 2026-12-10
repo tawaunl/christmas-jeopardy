@@ -20,7 +20,8 @@ LAYOUT: title bar, board, then a strip of team scores; everything stacks on phon
 }
 * { box-sizing: border-box; min-width: 0; }
 [hidden] { display: none !important; }
-html, body { height: 100%; }
+html { background: var(--pine-deep); }
+html, body { min-height: 100%; }
 body {
   margin: 0;
   background: radial-gradient(120% 90% at 50% 0%, #1b5a3d 0%, var(--pine) 45%, var(--pine-deep) 100%) fixed;
@@ -210,3 +211,15 @@ input:focus, select:focus { border-color: var(--gold); outline: none; }
   .cat { font-size: 10px; padding: 4px 2px; }
 }
 .card:focus { outline: none; }
+
+/* category picker */
+.picker { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 10px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid var(--line);
+  cursor: pointer; font-weight: 600; font-size: 14px; user-select: none;
+}
+.chip input { width: 18px; height: 18px; margin: 0; accent-color: var(--red); }
+.chip.on { background: var(--gold); color: #1c2b24; border-color: var(--gold); }
+.chip:focus-within { outline: 3px solid var(--gold); outline-offset: 2px; }
+.pick-hint { margin-top: 8px; text-align: left; }

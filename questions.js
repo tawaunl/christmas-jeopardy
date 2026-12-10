@@ -382,6 +382,31 @@ window.QUESTION_BANK = {
         { value: 600, clue: "In \"Trading Places,\" Eddie Murphy plays this street hustler turned commodities trader.", answer: "Who is Billy Ray Valentine?" },
         { value: 600, clue: "In \"Die Hard,\" this actor plays Argyle, the limo driver.", answer: "Who is De'voreaux White?" }
       ]
+    },
+
+    {
+      name: "Famous Christmas Quotes",
+      clues: [
+        { value: 100, clue: "\"Keep the change, ya filthy animal.\" Name the movie.", answer: "What is \"Home Alone\"?" },
+        { value: 100, clue: "\"You'll shoot your eye out!\" Name the movie.", answer: "What is \"A Christmas Story\"?" },
+        { value: 100, clue: "\"Son of a nutcracker!\" Name the movie.", answer: "What is \"Elf\"?" },
+        { value: 200, clue: "\"Bah! Humbug!\" Name the character.", answer: "Who is Ebenezer Scrooge?" },
+        { value: 200, clue: "\"God bless us, every one!\" Name the character.", answer: "Who is Tiny Tim?" },
+        { value: 200, clue: "\"Every time a bell rings, an angel gets his wings.\" Name the movie.", answer: "What is \"It's a Wonderful Life\"?" },
+        { value: 300, clue: "\"That's what Christmas is all about, Charlie Brown.\" Name the character.", answer: "Who is Linus?" },
+        { value: 300, clue: "\"Put that cookie down! Now!\" Name the movie.", answer: "What is \"Jingle All the Way\"?" },
+        { value: 300, clue: "\"Save the neck for me, Clark.\" Name the movie.", answer: "What is \"National Lampoon's Christmas Vacation\"?" },
+        { value: 300, clue: "\"Happy Christmas to all, and to all a good night!\" Name the 1823 poem.", answer: "What is \"A Visit from St. Nicholas\"?" },
+        { value: 400, clue: "\"Now I have a machine gun. Ho-ho-ho.\" Name the movie.", answer: "What is \"Die Hard\"?" },
+        { value: 400, clue: "\"Seeing isn't believing. Believing is seeing.\" Name the movie.", answer: "What is \"The Santa Clause\"?" },
+        { value: 400, clue: "\"Faith is believing in things when common sense tells you not to.\" Name the movie.", answer: "What is \"Miracle on 34th Street\"?" },
+        { value: 500, clue: "\"Maybe Christmas,\" he thought, \"doesn't come from a store.\" Name the character.", answer: "Who is the Grinch?" },
+        { value: 500, clue: "\"To me, you are perfect.\" These words on a cue card come from this movie.", answer: "What is \"Love Actually\"?" },
+        { value: 500, clue: "Maya Angelou read this Christmas poem of hers at the 2005 White House tree lighting.", answer: "What is \"Amazing Peace\"?" },
+        { value: 600, clue: "\"Yes, Virginia, there is a Santa Claus.\" This New York Sun editor wrote those words in 1897.", answer: "Who is Francis P. Church?" },
+        { value: 600, clue: "\"The days between Christmas and New Year's day are allowed as holidays.\" This abolitionist wrote it in 1845.", answer: "Who is Frederick Douglass?" },
+        { value: 600, clue: "On Christmas Eve 1967, this leader delivered \"A Christmas Sermon on Peace\" at Ebenezer Baptist Church.", answer: "Who is Martin Luther King Jr.?" }
+      ]
     }
   ],
 

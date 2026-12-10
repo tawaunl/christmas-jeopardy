@@ -45,13 +45,16 @@
     }).sort((a, b) => b.score - a.score);
 
     let repeats = 0;
+    const onBoard = new Set(); // keep the same answer from showing up twice on one board
     const cols = scored.slice(0, S.settings.cats).map(({ cat }) => ({
       name: cat.name,
       tiles: VALUES.map((v) => {
         const pool = cat.clues.filter((c) => c.value === v);
         let opts = pool.filter((c) => !used.has(c.id));
         if (!opts.length) { opts = pool; repeats++; }
-        const c = pick(opts);
+        const distinct = opts.filter((c) => !onBoard.has(c.answer));
+        const c = pick(distinct.length ? distinct : opts);
+        onBoard.add(c.answer);
         return { id: c.id, value: v, clue: c.clue, answer: c.answer, done: false, dd: false, by: null };
       }),
     }));

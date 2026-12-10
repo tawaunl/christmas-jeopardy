@@ -23,15 +23,15 @@ window.QUESTION_BANK = {
         { value: 200, clue: "Tom Hanks voices the conductor in this 2004 animated film about a train to the North Pole.", answer: "What is \"The Polar Express\"?" },
         { value: 300, clue: "In \"It's a Wonderful Life,\" an angel named Clarence shows this man what his town would be like without him.", answer: "Who is George Bailey?" },
         { value: 300, clue: "In \"Home Alone 2: Lost in New York,\" Kevin checks into this famous hotel.", answer: "What is the Plaza Hotel?" },
-        { value: 300, clue: "Ice Cube and Mike Epps get robbed by a thief dressed as Santa in this 2002 sequel.", answer: "What is \"Friday After Next\"?" },
+        { value: 300, clue: "In \"Elf,\" Buddy gets a job in the Christmas department of this New York store.", answer: "What is Gimbels?" },
         { value: 400, clue: "In \"Miracle on 34th Street,\" the department store Santa insists this is his real name.", answer: "Who is Kris Kringle?" },
-        { value: 400, clue: "Loretta Devine plays the head of the Whitfield family in this 2007 movie named after a Donny Hathaway song.", answer: "What is \"This Christmas\"?" },
-        { value: 400, clue: "Denzel Washington plays an angel named Dudley opposite Whitney Houston in this 1996 film.", answer: "What is \"The Preacher's Wife\"?" },
-        { value: 500, clue: "Danny Glover, Gabrielle Union, and Mo'Nique star in this 2016 film about a family's first Christmas after Mom passes.", answer: "What is \"Almost Christmas\"?" },
+        { value: 400, clue: "In \"Jingle All the Way,\" Arnold Schwarzenegger races around town hunting for this sold-out action figure.", answer: "Who is Turbo-Man?" },
+        { value: 400, clue: "Before he becomes Santa in \"The Santa Clause,\" Tim Allen's character is a marketing executive at a company that makes these.", answer: "What are toys?" },
+        { value: 500, clue: "In \"Gremlins,\" one of the three rules is never to feed Gizmo after this time.", answer: "What is midnight?" },
         { value: 500, clue: "In \"Elf,\" Buddy says the four main food groups are candy, candy canes, candy corn, and this.", answer: "What is syrup?" },
         { value: 500, clue: "Bill Murray plays a cold TV executive visited by three ghosts in this 1988 comedy.", answer: "What is \"Scrooged\"?" },
         { value: 600, clue: "In \"Die Hard,\" John McClane fights off thieves at a Christmas party in this fictional Los Angeles skyscraper.", answer: "What is Nakatomi Plaza?" },
-        { value: 600, clue: "Forest Whitaker plays toymaker Jeronicus Jangle in this 2020 Netflix musical.", answer: "What is \"Jingle Jangle: A Christmas Journey\"?" },
+        { value: 600, clue: "In \"Home Alone,\" burglars Harry and Marv call themselves by this name.", answer: "Who are the Wet Bandits?" },
         { value: 600, clue: "In \"It's a Wonderful Life,\" Clarence is trying to earn these by helping George Bailey.", answer: "What are his wings?" }
       ]
     },
@@ -199,6 +199,126 @@ window.QUESTION_BANK = {
         { value: 600, clue: "Charles Brown, 1947, later covered by Chuck Berry: \"Merry Christmas ___\"", answer: "What is \"Merry Christmas Baby\"?" },
         { value: 600, clue: "The Waitresses, 1981: \"Christmas ___\"", answer: "What is \"Christmas Wrapping\"?" }
       ]
+    },
+
+    {
+      name: "Black Christmas Movies",
+      clues: [
+        { value: 100, clue: "Tyler Perry's tough-talking grandma spends the holidays in a small Alabama town in this 2013 movie.", answer: "What is \"A Madea Christmas\"?" },
+        { value: 100, clue: "Ice Cube and Mike Epps get robbed by a thief dressed as Santa in this 2002 sequel.", answer: "What is \"Friday After Next\"?" },
+        { value: 100, clue: "Chris Brown plays the youngest Whitfield son, who dreams of singing, in this 2007 family movie.", answer: "What is \"This Christmas\"?" },
+        { value: 200, clue: "Denzel Washington plays an angel named Dudley opposite Whitney Houston in this 1996 film.", answer: "What is \"The Preacher's Wife\"?" },
+        { value: 200, clue: "Queen Latifah plays Georgia Byrd, who spends her savings on a dream holiday trip, in this 2006 comedy.", answer: "What is \"Last Holiday\"?" },
+        { value: 200, clue: "Morris Chestnut, Taye Diggs, and Nia Long reunite for Christmas in this 2013 sequel.", answer: "What is \"The Best Man Holiday\"?" },
+        { value: 300, clue: "Danny Glover, Gabrielle Union, and Mo'Nique star in this 2016 film about a family's first Christmas after Mom passes.", answer: "What is \"Almost Christmas\"?" },
+        { value: 300, clue: "Kat Graham plays a photographer whose antique Advent calendar seems to predict the future in this 2018 Netflix movie.", answer: "What is \"The Holiday Calendar\"?" },
+        { value: 300, clue: "In \"The Preacher's Wife,\" Whitney Houston's husband, a minister, is played by this actor.", answer: "Who is Courtney B. Vance?" },
+        { value: 400, clue: "Forest Whitaker plays toymaker Jeronicus Jangle in this 2020 Netflix musical.", answer: "What is \"Jingle Jangle: A Christmas Journey\"?" },
+        { value: 400, clue: "This director made both \"The Best Man\" (1999) and \"The Best Man Holiday\" (2013).", answer: "Who is Malcolm D. Lee?" },
+        { value: 400, clue: "Mariah Carey made her directing debut with this 2015 Hallmark Channel movie.", answer: "What is \"A Christmas Melody\"?" },
+        { value: 500, clue: "This writer-director made both \"Almost Christmas\" (2016) and \"Jingle Jangle\" (2020).", answer: "Who is David E. Talbert?" },
+        { value: 500, clue: "In \"Jingle Jangle,\" this young actress plays Journey, the toymaker's inventive granddaughter.", answer: "Who is Madalen Mills?" },
+        { value: 500, clue: "In \"Last Holiday,\" Georgia Byrd travels to a luxury spa hotel in this European country.", answer: "What is the Czech Republic?" },
+        { value: 600, clue: "The 2013 movie \"Black Nativity\" is based on a 1961 Christmas play by this Harlem Renaissance poet.", answer: "Who is Langston Hughes?" },
+        { value: 600, clue: "In the 2013 film \"Black Nativity,\" Jennifer Hudson plays a mother and this Oscar winner plays the preacher grandfather.", answer: "Who is Forest Whitaker?" },
+        { value: 600, clue: "In \"The Best Man Holiday,\" football star Lance Sullivan plays for this NFL team.", answer: "Who are the New York Giants?" }
+      ]
+    },
+
+    {
+      name: "Soul & Hip-Hop Holidays",
+      clues: [
+        { value: 100, clue: "The Temptations' 1980 version of this carol is a holiday soul radio staple.", answer: "What is \"Silent Night\"?" },
+        { value: 100, clue: "Kurtis Blow released this 1979 single, one of the first hip-hop holiday records.", answer: "What is \"Christmas Rappin'\"?" },
+        { value: 100, clue: "Destiny's Child named their 2001 holiday album after this title track.", answer: "What is \"8 Days of Christmas\"?" },
+        { value: 200, clue: "James Brown asked Santa to visit the neighborhood in this 1968 single.", answer: "What is \"Santa Claus Go Straight to the Ghetto\"?" },
+        { value: 200, clue: "TLC's version of this song about a winter ride appeared on the \"Home Alone 2\" soundtrack in 1992.", answer: "What is \"Sleigh Ride\"?" },
+        { value: 200, clue: "Otis Redding's soulful take on this Irving Berlin classic came out in 1968.", answer: "What is \"White Christmas\"?" },
+        { value: 300, clue: "The O'Jays sang that the holidays mean nothing without someone special in this 1969 song.", answer: "What is \"Christmas Ain't Christmas, New Year's Ain't New Year's Without the One You Love\"?" },
+        { value: 300, clue: "Snoop Dogg and friends covered James Brown's ghetto Santa song on this 1996 holiday album from Death Row Records.", answer: "What is \"Christmas on Death Row\"?" },
+        { value: 300, clue: "Mary J. Blige put a pun on her name in the title of this 2013 holiday album.", answer: "What is \"A Mary Christmas\"?" },
+        { value: 400, clue: "This R&B singer and producer released \"Christmas with Babyface\" in 1998.", answer: "Who is Babyface (Kenneth Edmonds)?" },
+        { value: 400, clue: "Toni Braxton's 2001 holiday album shares its name with frozen ice crystals.", answer: "What is \"Snowflakes\"?" },
+        { value: 400, clue: "John Legend put a play on his name in the title of this 2018 holiday album.", answer: "What is \"A Legendary Christmas\"?" },
+        { value: 500, clue: "Donny Hathaway co-wrote \"This Christmas\" with this songwriter.", answer: "Who is Nadine McKinnor?" },
+        { value: 500, clue: "This upbeat 1967 Stevie Wonder song lists all the things the holiday means to him.", answer: "What is \"What Christmas Means to Me\"?" },
+        { value: 500, clue: "Whitney Houston released this holiday album in 2003.", answer: "What is \"One Wish: The Holiday Album\"?" },
+        { value: 600, clue: "Booker T. & the M.G.'s released this instrumental holiday album on Stax in 1966.", answer: "What is \"In the Christmas Spirit\"?" },
+        { value: 600, clue: "This original song from the Jackson 5's 1970 Christmas album asks people to give love instead of presents.", answer: "What is \"Give Love on Christmas Day\"?" },
+        { value: 600, clue: "Darlene Love sang \"Christmas (Baby Please Come Home)\" on this late-night host's show nearly every year from 1986 to 2014.", answer: "Who is David Letterman?" }
+      ]
+    },
+
+    {
+      name: "Holiday TV Moments",
+      clues: [
+        { value: 100, clue: "Frank Costanza invents this holiday, celebrated with a plain aluminum pole, on \"Seinfeld.\"", answer: "What is Festivus?" },
+        { value: 100, clue: "Ross dresses up as the \"Holiday Armadillo\" for his son on this sitcom.", answer: "What is \"Friends\"?" },
+        { value: 100, clue: "Penny Proud's family celebrates this seven-day holiday in a famous episode of \"The Proud Family.\"", answer: "What is Kwanzaa?" },
+        { value: 200, clue: "On \"The Office,\" Michael Scott turns the Secret Santa into this gift-stealing game.", answer: "What is a Yankee swap?" },
+        { value: 200, clue: "Festivus includes the Airing of Grievances and the Feats of this.", answer: "What is strength?" },
+        { value: 200, clue: "Chris Rock narrates this sitcom set in 1980s Brooklyn, whose holiday episode twists its title into a Christmas pun.", answer: "What is \"Everybody Hates Chris\"?" },
+        { value: 300, clue: "On \"The Office,\" Michael blows way past the $20 Secret Santa limit by giving Ryan one of these.", answer: "What is an iPod?" },
+        { value: 300, clue: "When Ross is the Holiday Armadillo on \"Friends,\" Chandler shows up dressed as this.", answer: "Who is Santa?" },
+        { value: 300, clue: "On \"The Proud Family,\" Jo Marie Payton voices this tough grandma.", answer: "Who is Suga Mama?" },
+        { value: 400, clue: "Jo Marie Payton also played Harriette Winslow on this sitcom.", answer: "What is \"Family Matters\"?" },
+        { value: 400, clue: "In a two-part \"Office\" episode, Michael takes the guys to this hibachi chain to forget their holiday troubles.", answer: "What is Benihana?" },
+        { value: 400, clue: "Festivus first appeared in this 1997 \"Seinfeld\" episode, named after a labor dispute.", answer: "What is \"The Strike\"?" },
+        { value: 500, clue: "Ross becomes the Holiday Armadillo to teach his son Ben about this holiday.", answer: "What is Hanukkah?" },
+        { value: 500, clue: "In \"Moroccan Christmas,\" Dwight hoards this hot holiday doll on \"The Office.\"", answer: "What is Princess Unicorn?" },
+        { value: 500, clue: "\"The Simpsons\" aired its first full episode in December 1989, a Christmas story with this title.", answer: "What is \"Simpsons Roasting on an Open Fire\"?" },
+        { value: 600, clue: "In that first \"Simpsons\" Christmas episode, the family adopts this greyhound.", answer: "Who is Santa's Little Helper?" },
+        { value: 600, clue: "Festivus was a real family tradition started by the father of this \"Seinfeld\" writer.", answer: "Who is Dan O'Keefe?" },
+        { value: 600, clue: "\"Everybody Hates Chris\" is set in this Brooklyn neighborhood, often shortened to Bed-Stuy.", answer: "What is Bedford-Stuyvesant?" }
+      ]
+    },
+
+    {
+      name: "Pop Culture Christmas",
+      clues: [
+        { value: 100, clue: "Every November 1, this singer posts a video announcing \"It's time!\"", answer: "Who is Mariah Carey?" },
+        { value: 100, clue: "This scout elf from a 2005 book sits around the house watching kids for Santa.", answer: "What is the Elf on the Shelf?" },
+        { value: 100, clue: "This coffee chain's red holiday cups spark debate every year.", answer: "What is Starbucks?" },
+        { value: 200, clue: "This cable channel's \"Countdown to Christmas\" airs new holiday rom-coms all season.", answer: "What is the Hallmark Channel?" },
+        { value: 200, clue: "Polar bears became this soda brand's holiday mascots in 1993 ads.", answer: "What is Coca-Cola?" },
+        { value: 200, clue: "This candy brand's holiday ad shows foil-wrapped chocolates ringing like bells.", answer: "What is Hershey's (Kisses)?" },
+        { value: 300, clue: "In \"A Christmas Story,\" the Old Man wins this \"major award.\"", answer: "What is a leg lamp?" },
+        { value: 300, clue: "This network's \"25 Days of Christmas\" movie lineup used to air as ABC Family.", answer: "What is Freeform?" },
+        { value: 300, clue: "Taylor Swift's 2019 holiday single is named after the kind of place she grew up on in Pennsylvania.", answer: "What is \"Christmas Tree Farm\"?" },
+        { value: 400, clue: "Mariah Carey tried to trademark this title, but was turned down in 2022.", answer: "What is \"Queen of Christmas\"?" },
+        { value: 400, clue: "Bill Murray, George Clooney, and Miley Cyrus appear in this 2015 Netflix holiday special.", answer: "What is \"A Very Murray Christmas\"?" },
+        { value: 400, clue: "This actor voiced the Grinch in the 2018 animated movie.", answer: "Who is Benedict Cumberbatch?" },
+        { value: 500, clue: "In \"Love Actually,\" Hugh Grant plays this British official.", answer: "Who is the Prime Minister?" },
+        { value: 500, clue: "In \"Home Alone,\" Kevin scares off a pizza delivery guy with a fake gangster movie with this title.", answer: "What is \"Angels with Filthy Souls\"?" },
+        { value: 500, clue: "Kurt Russell plays Santa in this 2018 Netflix movie and its sequel.", answer: "What is \"The Christmas Chronicles\"?" },
+        { value: 600, clue: "In \"Love Actually,\" Mark silently confesses his love at Juliet's door using these.", answer: "What are cue cards?" },
+        { value: 600, clue: "The 2019 movie \"Last Christmas\" is built around the songs of this late singer.", answer: "Who is George Michael?" },
+        { value: 600, clue: "Netflix's \"A Christmas Prince\" is set in this made-up European kingdom.", answer: "What is Aldovia?" }
+      ]
+    },
+
+    {
+      name: "Modern Holiday Hits",
+      clues: [
+        { value: 100, clue: "Justin Bieber released this holiday album in 2011.", answer: "What is \"Under the Mistletoe\"?" },
+        { value: 100, clue: "Memes joke that this Canadian crooner thaws out every December, thanks to his 2011 album \"Christmas.\"", answer: "Who is Michael Bublé?" },
+        { value: 100, clue: "Kelly Clarkson's 2013 hit says the only gift she needs is you, right here.", answer: "What is \"Underneath the Tree\"?" },
+        { value: 200, clue: "*NSYNC released this holiday single in 1998.", answer: "What is \"Merry Christmas, Happy Holidays\"?" },
+        { value: 200, clue: "In 2019, John Legend and Kelly Clarkson recorded an update of this wintry duet with new lyrics.", answer: "What is \"Baby, It's Cold Outside\"?" },
+        { value: 200, clue: "This a cappella group released \"That's Christmas to Me\" in 2014.", answer: "Who is Pentatonix?" },
+        { value: 300, clue: "Ariana Grande released this holiday EP in 2015.", answer: "What is \"Christmas & Chill\"?" },
+        { value: 300, clue: "Gwen Stefani's 2017 holiday album shares its title with her duet with Blake Shelton.", answer: "What is \"You Make It Feel Like Christmas\"?" },
+        { value: 300, clue: "Coldplay released this holiday single in 2010.", answer: "What is \"Christmas Lights\"?" },
+        { value: 400, clue: "Sia released this holiday album in 2017.", answer: "What is \"Everyday Is Christmas\"?" },
+        { value: 400, clue: "Mariah Carey's 2010 holiday album sequel has this punny title.", answer: "What is \"Merry Christmas II You\"?" },
+        { value: 400, clue: "Kelly Clarkson's 2021 holiday album is titled \"When Christmas Comes ___.\"", answer: "What is \"When Christmas Comes Around...\"?" },
+        { value: 500, clue: "Meghan Trainor released this holiday album in 2020.", answer: "What is \"A Very Trainor Christmas\"?" },
+        { value: 500, clue: "Wham!'s \"Last Christmas\" video was filmed at a ski resort in this country.", answer: "What is Switzerland?" },
+        { value: 500, clue: "Taylor Swift released this six-song holiday EP in 2007.", answer: "What is \"The Taylor Swift Holiday Collection\"?" },
+        { value: 600, clue: "Michael Bublé's album \"Christmas\" first came out in this year.", answer: "What is 2011?" },
+        { value: 600, clue: "Mariah Carey's 2020 remake of \"Oh Santa!\" features Ariana Grande and this singer.", answer: "Who is Jennifer Hudson?" },
+        { value: 600, clue: "This Sia song went viral on TikTok in 2020 as fans tried to sing it in one breath.", answer: "What is \"Snowman\"?" }
+      ]
     }
   ],
 
@@ -210,6 +330,8 @@ window.QUESTION_BANK = {
     { category: "Christmas History", clue: "In 1843, Henry Cole had about 1,000 of these printed, the first of their kind sold to the public.", answer: "What are Christmas cards?" },
     { category: "Holiday Hits", clue: "Mariah Carey co-wrote \"All I Want for Christmas Is You\" with this songwriter and producer.", answer: "Who is Walter Afanasieff?" },
     { category: "Holiday Hits", clue: "Mel Tormé co-wrote \"The Christmas Song,\" made famous by Nat King Cole, with this partner.", answer: "Who is Robert Wells?" },
+    { category: "Holiday Words", clue: "Kwanzaa takes its name from a phrase meaning \"first fruits\" in this language.", answer: "What is Swahili?" },
+    { category: "Christmas TV", clue: "Boris Karloff narrated the 1966 \"Grinch\" special, but this man sang \"You're a Mean One, Mr. Grinch.\"", answer: "Who is Thurl Ravenscroft?" },
     { category: "Christmas in Space", clue: "In 1965, the Gemini 6 astronauts played \"Jingle Bells\" on these two small instruments they snuck aboard.", answer: "What are a harmonica and bells?" }
   ]
 };
